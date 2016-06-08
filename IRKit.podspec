@@ -2,7 +2,7 @@ osx_source_files = %w{Log IRKit IRKit+Internal IRPersistentStore IRHelper IRHTTP
 
 Pod::Spec.new do |s|
   s.name         = "IRKit"
-  s.version      = "1.0.1"
+  s.version      = "2.3.0"
   s.summary      = "Send/Receive Infrared signals via IRKit device."
   s.description  = <<-DESC
                      IRKit device and SDK(this library) lets you control your home electronics from your iOS devices.
